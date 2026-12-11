@@ -18,7 +18,7 @@ Transform the Creative Asset Validator from a standalone browser tool into a Clo
 
 3. **One-Click "Fix All"** — Upload one image, click "AI Fix All 163" (as shown in screenshots), and the tool generates correctly-sized derivatives for every off-size channel simultaneously. The Windows tool does one image at a time manually.
 
-4. **Image-to-Video (Animate)** — Converts still images to video ads using Google Veo 3.1. Produces 4-10 second motion creative from a single image. No local tool can do this.
+4. **Image-to-Video (Animate)** — Converts still images to video ads using Google Gemini Omni. Produces 4-10 second motion creative from a single image. No local tool can do this.
 
 5. **Cloud-Based via Cloudinary** — All processing happens via Cloudinary URL transformations and CDN. No local install, no OS dependency, works on any device. Assets are stored, transformed, and delivered via Cloudinary's global CDN.
 
@@ -72,7 +72,7 @@ Build a **custom MCP server** (`@itallstartedwithaidea/ad-creative-mcp`) that:
 | `batch_resize` | Generate all derivatives for a platform package (e.g., "GDN Essential") |
 | `analyze_creative` | AI analysis of creative effectiveness (hook, CTA, brand compliance) |
 | `generate_brand_kit` | Upload logo → generate all format variations via Cloudinary |
-| `animate_image` | Convert still image to video using Veo 3.1 |
+| `animate_image` | Convert still image to video using Gemini Omni |
 | `get_platform_specs` | Return specs for any supported advertising platform |
 | `check_compliance` | Validate asset against platform-specific policies |
 

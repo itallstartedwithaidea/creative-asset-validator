@@ -14,9 +14,9 @@
 
 **De complete oplossing voor het valideren, organiseren en optimaliseren van creatieve advertentie-assets op 50+ platforms met kogelvrije datapersistentie.**
 
-> 🎉 **NIEUW: v5.11.0 is er!** - 100% betrouwbaarheid bij verwijdering, nul console-errors, diagnostiek van wereldklasse. [Bekijk wat er nieuw is →](README-v5.11.0.md)
+> 🎉 **NIEUW: v5.11.0 is er!** - 100% betrouwbaarheid bij verwijdering, nul console-errors, diagnostiek van wereldklasse.
 
-[Snel starten](#snel-starten) | [v5.11.0 Docs](README-v5.11.0.md) | [Functies](#kernfuncties) | [Deployment](#deployment)
+[Snel starten](#snel-starten) | [Docs](_docs/README.md) | [Functies](#kernfuncties) | [Deployment](#deployment)
 
 </div>
 
@@ -83,7 +83,7 @@ Elke variatie behoudt de juiste beeldverhouding en bevat AI-upscaling voor bronn
 Directe toegang tot AI-generatiemogelijkheden:
 
 - **Tekst-naar-afbeelding**: Genereer visuals uit beschrijvingen met Gemini
-- **Afbeelding-naar-video**: Converteer stilstaande beelden naar beweging met Veo 3.1
+- **Afbeelding-naar-video**: Converteer stilstaande beelden naar beweging met Gemini Omni
 - **Outpainting**: Breid afbeeldingen uit naar nieuwe beeldverhoudingen
 - **Achtergrondverwijdering**: Isoleer onderwerpen direct
 

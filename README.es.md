@@ -14,9 +14,9 @@
 
 **La solución completa para validar, organizar y optimizar assets creativos publicitarios en más de 50 plataformas con persistencia de datos a prueba de todo.**
 
-> 🎉 **NUEVO: ¡v5.11.0 ya está aquí!** - Fiabilidad de eliminación al 100%, cero errores de consola, diagnósticos de clase mundial. [Ver novedades →](README-v5.11.0.md)
+> 🎉 **NUEVO: ¡v5.11.0 ya está aquí!** - Fiabilidad de eliminación al 100%, cero errores de consola, diagnósticos de clase mundial.
 
-[Inicio rápido](#inicio-rápido) | [Docs v5.11.0](README-v5.11.0.md) | [Características](#características-principales) | [Despliegue](#despliegue)
+[Inicio rápido](#inicio-rápido) | [Docs](_docs/README.md) | [Características](#características-principales) | [Despliegue](#despliegue)
 
 </div>
 
@@ -83,7 +83,7 @@ Cada variación mantiene las proporciones correctas e incluye escalado con IA pa
 Acceso directo a las capacidades de generación con IA:
 
 - **Texto a imagen**: Genere visuales a partir de descripciones con Gemini
-- **Imagen a video**: Convierta imágenes estáticas en movimiento con Veo 3.1
+- **Imagen a video**: Convierta imágenes estáticas en movimiento con Gemini Omni
 - **Outpainting**: Extienda imágenes a nuevas proporciones
 - **Eliminación de fondo**: Aísle sujetos instantáneamente
 
