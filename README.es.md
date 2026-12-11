@@ -64,7 +64,7 @@ Aproveche múltiples proveedores de IA para analizar la efectividad creativa:
 - **Cumplimiento de marca**: Verifique ubicación del logo, colores y directrices
 - **Predicción de rendimiento**: Estime el engagement, CTR y potencial de conversión
 
-El sistema orquesta Claude, GPT-4 y Gemini para proporcionar un análisis integral desde múltiples perspectivas.
+El sistema orquesta Claude, GPT-6 y Gemini para proporcionar un análisis integral desde múltiples perspectivas.
 
 ### Generador de Kit de marca
 

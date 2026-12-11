@@ -64,7 +64,7 @@ Benut meerdere AI-providers om creatieve effectiviteit te analyseren:
 - **Merknaleving**: Controleer logoplaatsing, kleuren en richtlijnen
 - **Prestatievoorspelling**: Schat engagement, CTR en conversiepotentieel
 
-Het systeem orkestreert Claude, GPT-4 en Gemini voor een uitgebreide analyse vanuit meerdere perspectieven.
+Het systeem orkestreert Claude, GPT-6 en Gemini voor een uitgebreide analyse vanuit meerdere perspectieven.
 
 ### Merkkit-generator
 

@@ -64,7 +64,7 @@ Exploitez plusieurs fournisseurs d'IA pour analyser l'efficacité créative :
 - **Conformité de marque** : Vérifiez le placement du logo, les couleurs et les guidelines
 - **Prédiction de performance** : Estimez l'engagement, le CTR et le potentiel de conversion
 
-Le système orchestre Claude, GPT-4 et Gemini pour fournir une analyse complète sous plusieurs perspectives.
+Le système orchestre Claude, GPT-6 et Gemini pour fournir une analyse complète sous plusieurs perspectives.
 
 ### Générateur de Kit de marque
 

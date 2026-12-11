@@ -26,7 +26,7 @@ Transform the Creative Asset Validator from a standalone browser tool into a Clo
 
 7. **Brand Kit Generator** — Upload one logo → generate 100+ format variations (social profiles, covers, Google Ads banners, favicons, email signatures). Uses Cloudinary smart-crop and auto-padding.
 
-8. **Video Intelligence** — Multi-model AI analysis of video ads (hook scoring, CTA detection, brand compliance, performance prediction). Uses Gemini, GPT-5.2, and Claude for comprehensive creative analysis.
+8. **Video Intelligence** — Multi-model AI analysis of video ads (hook scoring, CTA detection, brand compliance, performance prediction). Uses Gemini, GPT-6.2 Sol, and Claude for comprehensive creative analysis.
 
 9. **Browser-Based, No Backend Required** — Unlike the Windows app (local install, Windows-only), this runs in any browser. Could be embedded as a Cloudinary-powered widget for any client.
 
